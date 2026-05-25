@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "appId": null,
+  "appDisplayName": "Vehicle Pricing Intelligence Platform – Insurance",
+  "region": "prod",
+  "environmentId": "15c7cf15-bfa4-e984-a64e-ef99a12de7cd",
+  "description": " ",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {},
+  "databaseReferences": {}
+}
